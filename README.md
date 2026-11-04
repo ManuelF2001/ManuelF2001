@@ -1,4 +1,4 @@
-# Hello there 👋
+# Hello there
 
 
 ```python
@@ -21,7 +21,7 @@ me = SoftwareEngineer()
 me.say_hi()
 ```
 
-## 🔧 Technologies & Tools
+## Technologies & Tools
 
 
 **Programming Languages:**
@@ -48,13 +48,13 @@ me.say_hi()
 ![Figma](https://img.shields.io/badge/Tools-Figma-informational?style=flat&logo=figma&logoColor=white&color=6aa6f8)
 ![SSH](https://img.shields.io/badge/Tools-SSH-informational?style=flat&logo=gnu-bash&logoColor=white&color=6aa6f8)
 
-## 🌱 Currently Exploring
+##  Currently Exploring
 
 ![Learning-Rust](https://img.shields.io/badge/Learning-Rust-informational?style=flat&logo=rust&logoColor=white&color=6aa6f8)
 ![Working-on-Optimization](https://img.shields.io/badge/Working%20On-Performance%20Optimization-informational?style=flat&color=6aa6f8)
 ![Exploring-DistributedSystems](https://img.shields.io/badge/Exploring-Distributed%20Systems-informational?style=flat&color=6aa6f8)
 
-## 📫 Connect With Me
+##  Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Manuel%20Fernandes-informational?style=flat&logo=linkedin&logoColor=white&color=6aa6f8)](https://www.linkedin.com/in/manuel-fernandes-250b93364/)
 [![GitHub](https://img.shields.io/badge/GitHub-Manuel%20Fernandes-informational?style=flat&logo=github&logoColor=white&color=6aa6f8)](https://github.com/ManuelF2001)
